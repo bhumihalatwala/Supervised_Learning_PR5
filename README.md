@@ -1,5 +1,7 @@
 # 🎓 Smart Outcome Predictor – Student Outcome & Score Prediction
 
+**Live Application:** https://smart-outcome-predictor-project.streamlit.app/
+
 ## 📌 Project Overview
 
 This project applies supervised ensemble machine learning techniques to predict student learning outcomes in an EdTech analytics environment.
@@ -176,3 +178,5 @@ This project demonstrates an end-to-end ensemble machine learning workflow for p
 It compares single trees, Bagging, AdaBoost, XGBoost, Voting, and Stacking ensembles across both classification and regression tasks.
 
 The **Stacking Classifier** and **Stacking Regressor** are selected for deployment to support early identification of at-risk students and enable timely academic interventions.
+
+**Explanation Video:** https://drive.google.com/file/d/1SJSwJTL4uMsEE8Tug5Jov5MhRwqDThIT/view?usp=sharing
